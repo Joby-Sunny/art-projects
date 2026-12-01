@@ -1,0 +1,31 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+ol,
+li,
+ul,
+body {
+	margin: 0px;
+	padding: 0px;
+}
+
+body {
+	width: 100vw;
+	height: 100vh;
+	margin: 5px;
+}
+
+.title {
+	font-family: fantasy, serif;
+	font-size: 32px;
+	color: #1a1a1a;
+	padding-bottom: 1.5rem;
+	text-align: center;
+}
+
+.canvas {
+	text-align: center;
+}

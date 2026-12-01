@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVG Image One</title>
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <h1 class='title'>SVG One</h1>
+  <div class="canvas">
+    <svg class='canvas' height="720" width="1024" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hill" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#b2bd7e" />
+          <stop offset="100%" stop-color="#b8c288" />
+        </linearGradient>
+      </defs>
+
+      <g id="background" fill="#d9d28b">
+        <rect x="0" y="0" width="100%" height="100%" />
+      </g>
+
+      <g id="sun">
+        <circle r="40" cx="220" cy="55" fill="#9ab17a" />
+      </g>
+
+      <!-- <g id="cloud-1"> -->
+      <!--   <circle r="24" cx="400" cy="60" fill="#a9bc8d" /> -->
+      <!--   <circle r="16" cx="375" cy="64" fill="#a9bc8d" /> -->
+      <!--   <circle r="18" cx="432" cy="64" fill="#a9bc8d" /> -->
+      <!--   <rect x="360" y="70" width="88" height="20" fill="#d9d28b" /> -->
+      <!-- </g> -->
+
+      <g id='hill-grop' fill="url(#hill)">
+        <ellipse rx="580" ry="400" cx="200" cy="720" />
+        <ellipse rx="320" ry="420" cx="800" cy="600" />
+      </g>
+
+      <g id='tree-1'>
+        <ellipse rx="62" ry="120" cx="358" cy="480" fill="#839162" />
+        <rect x="358" y="480" width="4" height="150" fill="#262b21" />
+        <rect x="358" y="479" width="4" height="16" fill="#262b21" transform="rotate(50 360 495)" />
+        <rect x="358" y="510" width="4" height="36" fill="#262b21" transform="rotate(320 360 546)" />
+      </g>
+
+      <g id='tree-2'>
+        <ellipse rx="70" ry="115" cx="160" cy="390" fill="#839162" />
+        <rect x="160" y="410" width="4" height="150" fill="#262b21" />
+        <rect x="160" y="440" width="4" height="28" fill="#262b21" transform="rotate(315 162 468)" />
+        <rect x="160" y="410" width="4" height="38" fill="#262b21" transform="rotate(45 162 448)" />
+      </g>
+
+      <g id='tree-3'>
+        <ellipse rx="75" ry="110" cx="760" cy="345" fill="#839162" />
+        <rect x="760" y="368" width="4" height="140" fill="#262b21" />
+        <rect x="760" y="380" width="4" height="34" fill="#262b21" transform="rotate(45 762 414)" />
+        <rect x="760" y="374" width="4" height="22" fill="#262b21" transform="rotate(315 762 396)" />
+      </g>
+
+      <!-- Fallback for if browser doens't support SVG-->
+      Looks like your browser doesn't support svg
+    </svg>
+  </div>
+</body>
+
+</html>
